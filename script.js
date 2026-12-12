@@ -70,3 +70,15 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
     }
   });
 });
+
+document.querySelectorAll('.discord-copy').forEach(button => {
+  button.addEventListener('click', async () => {
+    const username = button.dataset.copy;
+    try {
+      await navigator.clipboard.writeText(username);
+      notify('تم نسخ يوزر ديسكورد: ' + username);
+    } catch {
+      notify('يوزر التواصل: ' + username);
+    }
+  });
+});
