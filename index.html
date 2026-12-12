@@ -16,7 +16,7 @@
 <header><nav class="nav container">
 <a class="brand" href="#home"><b>D</b><span>DAISCO<small>TOP STORE</small></span></a>
 <button class="menu" id="menu" aria-label="القائمة">☰</button>
-<div class="links" id="links"><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#about">من نحن</a><a href="#developers">المطورون</a><a href="#how">طريقة العمل</a><a href="#faq">الأسئلة</a></div>
+<div class="links" id="links"><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#about">من نحن</a><a href="#developers">المطورون</a><a href="#showcase">أعمالنا</a><a href="#behind-scenes">الكواليس</a><a href="#how">طريقة العمل</a><a href="#faq">الأسئلة</a></div>
 <a class="nav-cta" href="#services">اطلب خدمتك ↗</a>
 </nav></header>
 <main>
@@ -36,7 +36,33 @@
 <article class="card reveal"><div class="card-icon">⚙</div><label>SETUP</label><h3>تطوير وإعداد السيرفرات</h3><p>تنظيم الرومات والرتب والصلاحيات وتجهيز سيرفر ديسكورد.</p><div class="price">$3 <small>يبدأ من</small></div><button class="order" data-service="تطوير وإعداد السيرفرات" data-price="$3">اطلب الخدمة <b>↗</b></button></article>
 </div><p class="note">* الأسعار بالدولار الأمريكي وهي أسعار بداية وليست سعراً نهائياً لكل مشروع.</p></section>
 <section class="section about" id="about"><div class="container about-grid"><div class="about-art reveal"><b>D<span>.</span></b><small>BUILT WITH PASSION & CODE</small></div><div class="reveal"><small class="kicker">WHO WE ARE</small><h2>مو مجرد متجر،<br><em>فريق يصنع الفرق.</em></h2><p>دايسكو توب ستور مشروع رقمي يهتم بخدمات ديسكورد والبرمجة وتصميم المواقع. نبدأ بفهم طلبك، نوضح التفاصيل، ونتفق على السعر قبل الشغل.</p><div class="pills"><span>✓ تواصل واضح</span><span>✓ أسعار معلنة</span><span>✓ حلول حسب الطلب</span></div></div></div></section>
-<section class="section container" id="developers"><div class="heading reveal"><small>THE TEAM</small><h2>تعرف على <em>المطورين</em></h2><p>العقول اللي تشتغل خلف الكواليس.</p></div><div class="team"><article class="person reveal"><b>D</b><h3>DASTO</h3><small>Developer</small></article><article class="person reveal"><b>V</b><h3>VALERY</h3><small>Developer</small></article></div></section>
+<section class="section container" id="developers"><div class="heading reveal"><small>THE TEAM</small><h2>تعرف على <em>المطورين</em></h2><p>العقول اللي تشتغل خلف الكواليس.</p></div><div class="team"><article class="person reveal"><b>D</b><h3>DASTO</h3><small>Developer</small><button class="discord-copy" type="button" data-copy="ujl6">تواصل ديسكورد <span>@ujl6</span> <i>نسخ</i></button></article><article class="person reveal"><b>V</b><h3>VALERY</h3><small>Developer</small><p class="private-contact">التواصل عبر فريق المتجر</p></article></div></section>
+<section class="section container showcase" id="showcase">
+<div class="heading reveal"><small>OUR SHOWCASE</small><h2>نماذج <em>من شغلنا</em></h2><p>تصاميم استعراضية من تنفيذ DAISCO لتوضيح نوع الخدمات التي نقدمها.</p></div>
+<div class="showcase-grid">
+<article class="showcase-card reveal"><img src="images/website-demo.svg" alt="نموذج تصميم موقع داكن"><div><small>WEB DESIGN</small><h3>نماذج المواقع</h3><p>واجهات متجاوبة وصفحات تعريفية بتصميم عصري.</p></div></article>
+<article class="showcase-card reveal"><img src="images/bot-demo.svg" alt="نموذج لوحة بوت ديسكورد"><div><small>DISCORD BOT</small><h3>استعراض البوتات</h3><p>لوحة توضيحية لأوامر الإدارة والترحيب والتذاكر.</p></div></article>
+<article class="showcase-card reveal"><img src="images/server-demo.svg" alt="نموذج تنظيم سيرفر ديسكورد"><div><small>SERVER SETUP</small><h3>تصميم السيرفرات</h3><p>تنظيم القنوات والرتب وأقسام المجتمع.</p></div></article>
+</div><p class="showcase-disclaimer">هذه صور ونماذج تصميم تجريبية للعرض، وليست لقطات من مشاريع عملاء منفذة.</p>
+</section>
+<section class="section behind" id="behind-scenes"><div class="container">
+<div class="heading reveal"><small>BEHIND THE SCENES</small><h2>من <em>كواليس التطوير</em></h2><p>لمحة عن مراحل بناء المشاريع والأدوات المستخدمة.</p></div>
+<div class="behind-grid">
+<div class="code-window reveal"><div class="window-bar"><i></i><i></i><i></i><span>project.js</span></div><pre><code><span>const</span> project = {
+  name: <b>"DAISCO"</b>,
+  focus: [<b>"Discord"</b>, <b>"Web"</b>],
+  quality: <b>"Clean & Responsive"</b>,
+  status: <b>"Building..."</b>
+};
+
+<span>function</span> buildIdea(idea) {
+  return design(idea)
+    .then(develop)
+    .then(test);
+}</code></pre></div>
+<div class="behind-copy reveal"><span class="kicker">IDEA → DESIGN → CODE</span><h3>كل مشروع يبدأ بفكرة.</h3><p>نرتب المتطلبات، نرسم شكل الواجهة، نبرمج الوظائف، وبعدها نختبر التجربة على الكمبيوتر والموبايل قبل التسليم.</p><div class="pills"><span>01 التخطيط</span><span>02 التصميم</span><span>03 البرمجة</span><span>04 الاختبار</span></div></div>
+</div>
+</div></section>
 <section class="section how" id="how"><div class="container"><div class="heading reveal"><small>HOW IT WORKS</small><h2>شلون نشتغل؟</h2></div><div class="steps"><article class="reveal"><b>01</b><h3>اختار الخدمة</h3><p>حدد الخدمة المناسبة من المتجر.</p></article><article class="reveal"><b>02</b><h3>أرسل التفاصيل</h3><p>اكتب فكرتك والمتطلبات اللي تحتاجها.</p></article><article class="reveal"><b>03</b><h3>نتفق ونبدأ</h3><p>نراجع السعر والمدة ثم نبدأ بعد الاتفاق.</p></article></div></div></section>
 <section class="section container" id="faq"><div class="heading reveal"><small>FAQ</small><h2>أسئلة <em>شائعة</em></h2></div><div class="faqs"><details><summary>هل الأسعار نهائية؟ <b>＋</b></summary><p>لا، هي أسعار تبدأ منها الخدمة. السعر النهائي يعتمد على تفاصيل المشروع ونتفق عليه قبل التنفيذ.</p></details><details><summary>شلون أطلب خدمة؟ <b>＋</b></summary><p>اضغط اطلب الخدمة، اكتب بياناتك، ثم انسخ رسالة الطلب وأرسلها لفريق المتجر.</p></details><details><summary>أگدر أطلب مشروع خاص؟ <b>＋</b></summary><p>أكيد، اختار مشروع مخصص في النموذج واشرح فكرتك.</p></details></div></section>
 <section class="section contact" id="contact"><div class="container contact-grid"><div class="reveal"><small class="kicker">LET'S BUILD SOMETHING</small><h2>عندك فكرة؟<br><em>خل ننفذها.</em></h2><p>جهّز طلبك برسالة واضحة وشاركها مع فريق دايسكو عبر قناة التواصل الرسمية.</p></div>
